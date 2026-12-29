@@ -1,6 +1,6 @@
 <p><img src="./assets/banner.svg" alt="Da tela ao banco de dados. Leonardo Barbosa, Engenheiro de Software." width="100%"></p>
 
-Engenheiro de Software, de Santos (SP) 🇧🇷, construindo APIs em **C#/.NET** e interfaces em **Angular** e **React**.
+Engenheiro de Software Pleno, de Santos (SP) 🇧🇷, construindo APIs em **C#/.NET** e interfaces em **Angular** e **React**.
 
 Atualmente na **Brasil Terminal Portuário (BTP)**, como Analista de Sistemas Pleno, desenvolvendo e integrando sistemas distribuídos com .NET, Angular, Oracle e RabbitMQ. Antes, passei pela **Mosten**, trabalhando com .NET, Angular, React e SQL Server.
 
